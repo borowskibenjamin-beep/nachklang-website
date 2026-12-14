@@ -45,7 +45,15 @@
     font-size: clamp(34px, 7vw, 46px); line-height: 1.15; color: var(--blau);
     margin-bottom: 18px;
   }
-  .preis { font-size: 20px; margin-bottom: 8px; }
+  .preis { font-size: 20px; margin-bottom: 12px; }
+  .hero-btn {
+    display: block; text-align: center; text-decoration: none; margin: 18px 0 10px;
+    background: var(--blau); color: var(--weiss); border-radius: 12px; padding: 17px; font-weight: 600;
+  }
+  .ansicht {
+    display: block; width: 100%; max-width: 320px; height: 330px; margin: 24px auto 0;
+    object-fit: cover; object-position: top; border: 1px solid var(--linie); border-radius: 18px;
+  }
   .preis s { color: var(--grau); }
   .preis strong { color: var(--blau); }
   .frist { color: var(--grau); font-size: 17px; }
@@ -118,32 +126,14 @@
 
 <main>
   <div class="wrap hero">
-    <p class="eyebrow">Bis 31. Dezember 2026</p>
-    <h1>Wir schenken Ihnen die vollständige Begleitung.</h1>
-    <p class="preis"><s>39 €</s> &nbsp;<strong>kostenlos</strong> für Ihren Trauerfall</p>
-    <p class="frist">Einfach unten anfragen – Sie erhalten Ihren persönlichen Zugangscode per E-Mail.</p>
+    <p class="eyebrow">Nach einem Todesfall · App für iPhone und Android</p>
+    <h1>Welche Verträge laufen noch weiter?</h1>
+    <p class="preis">Die App sucht sie in Ihrem Kontoauszug und schreibt die Kündigungsbriefe.</p>
+    <p class="preis">Bis 31. Dezember: <s>39 €</s> &nbsp;<strong>geschenkt</strong></p>
+    <a class="hero-btn" id="heroBtn" href="#anfragen">Zugangscode anfragen</a>
+    <p class="frist">Kein Abo, keine Zahlungsdaten.</p>
+    <img class="ansicht" src="aktion-analyse.jpg" width="540" height="1200" alt="Ansicht aus der App: erkannte Verträge und Abos mit Fristen">
   </div>
-
-  <section>
-    <div class="wrap">
-      <h2>Was Nachklang für Sie übernimmt</h2>
-      <ul class="punkte">
-        <li><strong>Laufende Verträge finden</strong>Kontoauszug fotografieren – Nachklang erkennt Abos, Versicherungen und Verträge, die weiter abbuchen.</li>
-        <li><strong>Kündigungsbriefe in einer Minute</strong>Vorausgefüllt mit den Angaben aus der Sterbeurkunde. Ausdrucken, unterschreiben, abschicken.</li>
-        <li><strong>Fristen im Blick</strong>Nachklang erinnert Sie, was als Nächstes zu tun ist.</li>
-        <li><strong>Ihre Daten bleiben auf Ihrem Gerät</strong>Kontoauszüge werden nicht hochgeladen. Alles wird direkt auf Ihrem Smartphone verarbeitet.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="warum">
-    <div class="wrap">
-      <h2>Warum wir das verschenken</h2>
-      <p>Nachklang ist neu. Ich habe die App entwickelt, weil nach einem Todesfall so viel Papierkram auf einmal kommt – in einer Zeit, in der eigentlich kein Kopf dafür frei ist.</p>
-      <p>Damit Nachklang wirklich hilft, möchte ich von Menschen lernen, die gerade in dieser Situation sind. Deshalb schenke ich Ihnen den vollen Zugang. Wenn Sie mögen, frage ich Sie später einmal, wie es Ihnen damit ergangen ist – mehr nicht.</p>
-      <p class="unterschrift">Benjamin Borowski, Penzberg</p>
-    </div>
-  </section>
 
   <section id="anfragen">
     <div class="wrap">
@@ -166,16 +156,6 @@
             <label><input type="radio" name="geraet" value="Android"> Android</label>
           </div>
 
-          <label for="herkunft">Wie haben Sie von uns erfahren? <span style="font-weight:400;color:var(--grau)">(freiwillig)</span></label>
-          <select id="herkunft" name="herkunft">
-            <option value="">Bitte wählen</option>
-            <option>Bestattungsinstitut</option>
-            <option>Google-Suche</option>
-            <option>YouTube</option>
-            <option>Facebook / Gruppe</option>
-            <option>Freunde / Familie</option>
-            <option>Anders</option>
-          </select>
 
           <label class="einwilligung">
             <input type="checkbox" name="einwilligung" value="ja" required>
@@ -185,7 +165,9 @@
           <button type="submit" id="sendenBtn">Zugangscode anfragen</button>
           <p class="fehler" id="fehler">Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an info@nachklang.app.</p>
           <p class="hinweis">Kein Abo, keine Zahlungsdaten. Sie erhalten den Code in der Regel innerhalb von 24 Stunden.</p>
+          <p class="hinweis" id="ansehen">Lieber erst ansehen? <a href="/download?utm_source=aktion">App kostenlos laden</a> und den Code später anfragen.</p>
         </form>
+
 
         <div class="meldung" id="danke">
           <h3>Vielen Dank.</h3>
@@ -199,6 +181,28 @@
       </div>
     </div>
   </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Was Nachklang für Sie übernimmt</h2>
+      <ul class="punkte">
+        <li><strong>Laufende Verträge finden</strong>Kontoauszug fotografieren – Nachklang erkennt Abos, Versicherungen und Verträge, die weiter abbuchen.</li>
+        <li><strong>Kündigungsbriefe in einer Minute</strong>Vorausgefüllt mit den Angaben aus der Sterbeurkunde. Ausdrucken, unterschreiben, abschicken.</li>
+        <li><strong>Fristen im Blick</strong>Nachklang erinnert Sie, was als Nächstes zu tun ist.</li>
+        <li><strong>Ihre Daten bleiben auf Ihrem Gerät</strong>Kontoauszüge werden nicht hochgeladen. Alles wird direkt auf Ihrem Smartphone verarbeitet.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="warum">
+    <div class="wrap">
+      <h2>Warum wir das verschenken</h2>
+      <p>Nachklang ist neu. Ich habe die App entwickelt, weil nach einem Todesfall so viel Papierkram auf einmal kommt – in einer Zeit, in der eigentlich kein Kopf dafür frei ist.</p>
+      <p>Damit Nachklang wirklich hilft, möchte ich von Menschen lernen, die gerade in dieser Situation sind. Deshalb schenke ich Ihnen den vollen Zugang. Wenn Sie mögen, frage ich Sie später einmal, wie es Ihnen damit ergangen ist – mehr nicht.</p>
+      <p class="unterschrift">Benjamin Borowski, Penzberg</p>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -217,6 +221,7 @@
   if (new Date() >= ENDE) {
     form.style.display = 'none';
     document.getElementById('beendet').style.display = 'block';
+    document.getElementById('heroBtn').style.display = 'none';
   }
 
   // Herkunft aus dem Link übernehmen, z. B. nachklang.app/aktion.html?quelle=bestatter
